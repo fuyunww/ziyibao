@@ -1,0 +1,10 @@
+com/ziyibao/controller/ApiController.class
+com/ziyibao/controller/ImportController.class
+com/ziyibao/model/Textbook.class
+com/ziyibao/model/Vocab.class
+com/ziyibao/repo/VocabRepository.class
+com/ziyibao/repo/DbInit.class
+com/ziyibao/model/UserVocab.class
+com/ziyibao/service/EbbinghausService.class
+com/ziyibao/Application.class
+com/ziyibao/service/PdfImportService.class

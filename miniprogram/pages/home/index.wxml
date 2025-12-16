@@ -1,0 +1,12 @@
+<view class="container">
+  <view class="card">
+    <view>今日待复习：{{dueCount}} 个</view>
+    <view>今日可学习：{{newCount}} 个</view>
+    <view>当前教材：{{tbLabel}}</view>
+  </view>
+  <button class="btn" bindtap="toReview">开始复习</button>
+  <button class="btn" bindtap="toDaily">立即学习10个新词</button>
+  <button class="btn" bindtap="toVocab">切换教材</button>
+  <button class="btn" bindtap="toGenerate">生成读物</button>
+  <button class="btn" bindtap="toProfile">个人中心</button>
+</view>

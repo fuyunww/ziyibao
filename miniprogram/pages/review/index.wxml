@@ -1,0 +1,16 @@
+<view class="container">
+  <view class="card" wx:if="{{current}}">
+    <view style="font-size:24px;">{{current.word}}</view>
+    <view wx:if="{{showDef}}">{{current.definition}}</view>
+    <button class="btn" bindtap="toggleDef">显示释义</button>
+    <view style="display:flex;gap:8px;">
+      <button class="btn" data-level="0" bindtap="submitLevel">未掌握</button>
+      <button class="btn" data-level="1" bindtap="submitLevel">模糊</button>
+      <button class="btn" data-level="2" bindtap="submitLevel">熟练</button>
+    </view>
+    <canvas canvas-id="curve" style="width:100%;height:180px;margin-top:12px;"></canvas>
+  </view>
+  <view wx:else>
+    <view class="card">今日无待复习项目</view>
+  </view>
+</view>

@@ -1,0 +1,4 @@
+page{background:#f7f7f7;color:#222}
+.container{padding:16px}
+.btn{margin:8px 0}
+.card{background:#fff;border-radius:8px;padding:12px;margin:8px 0}

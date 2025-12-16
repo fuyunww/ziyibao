@@ -1,0 +1,19 @@
+<view class="container">
+  <view class="card">
+    <picker mode="selector" range="{{tbLabels}}" bindchange="onTextbook">
+      <view>教材：{{tbLabels[tbIndex]}}</view>
+    </picker>
+  </view>
+  <view class="card" wx:for="{{list}}" wx:key="id">
+    <view style="display:flex;justify-content:space-between;align-items:center;">
+      <view>
+        <view style="font-size:20px;">{{item.word}}</view>
+        <view style="font-size:12px;color:#666;">{{item.pinyin}}</view>
+      </view>
+      <view>
+        <button class="btn" data-id="{{item.id}}" bindtap="addPlan">加入复习</button>
+        <button class="btn" data-id="{{item.id}}" bindtap="addPlanToday" style="margin-left:8px;background:#ff9f1a;">加入今日</button>
+      </view>
+    </view>
+  </view>
+</view>

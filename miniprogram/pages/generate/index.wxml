@@ -1,0 +1,11 @@
+<view class="container">
+  <view class="card">
+    <textarea placeholder="输入生字词，用逗号分隔" value="{{words}}" bindinput="onWords"></textarea>
+    <radio-group bindchange="onMode">
+      <label><radio value="课内" checked="{{mode==='课内'}}"/>课内</label>
+      <label style="margin-left:16px;"><radio value="课外" checked="{{mode==='课外'}}"/>课外</label>
+    </radio-group>
+    <button class="btn" bindtap="generate">生成</button>
+  </view>
+  <view class="card" wx:if="{{result}}">{{result.text}}</view>
+</view>

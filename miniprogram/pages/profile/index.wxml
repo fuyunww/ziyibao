@@ -1,0 +1,5 @@
+<view class="container">
+  <view class="card">复习记录与成就</view>
+  <view class="card">连续打卡天数：{{streak}}</view>
+  <view class="card">待支持导出报告</view>
+</view>

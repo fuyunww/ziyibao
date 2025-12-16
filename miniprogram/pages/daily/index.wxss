@@ -1,0 +1,8 @@
+.btn{background:#07c160;color:#fff}
+.card{padding:12px;margin:8px;background:#fff;border-radius:8px}
+.container{padding:12px}
+.overlay{position:fixed;left:0;top:0;right:0;bottom:0;z-index:999}
+.mask{position:absolute;left:0;top:0;right:0;bottom:0;background:rgba(0,0,0,0.4)}
+.panel{position:absolute;left:5%;right:5%;top:20%;background:#fff;border-radius:10px;padding:16px;box-shadow:0 6px 18px rgba(0,0,0,0.2)}
+.word{font-size:24px;margin-bottom:8px}
+.actions{display:flex;gap:8px;justify-content:space-between;margin-top:12px}

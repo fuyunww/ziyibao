@@ -1,0 +1,34 @@
+<view class="container">
+  <view class="card">
+    <view>今日新词（{{newCount}}）</view>
+  </view>
+  <view>
+    <block wx:for="{{list}}" wx:key="id">
+      <view class="card" style="display:flex;justify-content:space-between;align-items:center;">
+        <view>{{item.word}}</view>
+        <view style="display:flex;gap:8px;">
+          <button class="btn" data-id="{{item.id}}" bindtap="openCard">学习卡片</button>
+          <button class="btn" data-id="{{item.id}}" bindtap="addPlan">加入计划</button>
+        </view>
+      </view>
+    </block>
+  </view>
+  <view class="card" wx:if="{{reviewCount>0}}" style="display:flex;justify-content:space-between;align-items:center;">
+    <view>到期复习：{{reviewCount}} 个</view>
+    <button class="btn" bindtap="toReview">去复习</button>
+  </view>
+  <view wx:if="{{showCard}}" class="overlay">
+    <view class="mask" bindtap="closeCard"></view>
+    <view class="panel">
+      <view class="word">{{cardItem.word}}</view>
+      <view wx:if="{{cardItem.pinyin}}">拼音：{{cardItem.pinyin}}</view>
+      <view wx:if="{{cardItem.definition}}">释义：{{cardItem.definition}}</view>
+      <view wx:if="{{cardItem.example}}">例句：{{cardItem.example}}</view>
+      <view class="actions">
+        <button class="btn" bindtap="prevCard">上一条</button>
+        <button class="btn" bindtap="closeCard">关闭</button>
+        <button class="btn" bindtap="nextCard">下一条</button>
+      </view>
+    </view>
+  </view>
+</view>

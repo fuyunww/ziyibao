@@ -1,0 +1,3 @@
+.btn{background:#07c160;color:#fff}
+.card{padding:12px;margin:8px;background:#fff;border-radius:8px}
+.container{padding:12px}
